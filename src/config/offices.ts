@@ -7,18 +7,18 @@ export type Office = {
 
 export const offices: Office[] = [
   {
-    city: "Mumbai",
-    focus: "Corporate and M&A",
+    city: "Gulbarga",
     address: null,
   },
   {
-    city: "New Delhi",
-    focus: "Regulatory and competition",
+    city: "Latur",
+    address: null,
+  },
+  {
+    city: "Hyderabad",
     address: null,
   },
   {
     city: "Bengaluru",
-    focus: "Venture, technology and retainers",
     address: null,
-  },
 ];
