@@ -21,4 +21,4 @@ export const offices: Office[] = [
   {
     city: "Bengaluru",
     address: null,
-];
+  }];
