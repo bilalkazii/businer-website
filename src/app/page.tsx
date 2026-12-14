@@ -1,4 +1,5 @@
 ﻿import type { Metadata } from "next";
+import Image from "next/image";
 import { Hero } from "@/components/hero/Hero";
 import { Corridors } from "@/components/home/Corridors";
 import { JourneyPreview } from "@/components/home/JourneyPreview";
@@ -9,6 +10,7 @@ import { ArrowLink } from "@/components/ui/ArrowLink";
 import { ConsultationCta } from "@/components/ui/ConsultationCta";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { JsonLd } from "@/components/seo/JsonLd";
+import { architectureImages } from "@/content/architecture";
 import { practiceAreas } from "@/content/site";
 import { siteConfig } from "@/config/site";
 
@@ -70,6 +72,28 @@ export default function HomePage() {
       {/* PRACTICE AREAS -------------------------------------------------- */}
       <section id="services" className="section">
         <div className="container-wide">
+          <div className="relative mb-12 h-[150px] overflow-hidden rounded-[4px] border border-line bg-mist-2 sm:h-[200px] lg:mb-16 lg:h-[240px]">
+            <Image
+              src={architectureImages.hero.src}
+              alt=""
+              aria-hidden="true"
+              fill
+              placeholder="blur"
+              blurDataURL={architectureImages.hero.blurDataURL}
+              sizes="(min-width: 1328px) 1240px, 100vw"
+              quality={80}
+              className="object-cover object-[50%_38%]"
+            />
+            <div
+              aria-hidden="true"
+              className="absolute inset-0 bg-gradient-to-r from-navy/30 via-transparent to-transparent"
+            />
+            <span
+              aria-hidden="true"
+              className="absolute bottom-4 left-4 h-px w-12 bg-white/70"
+            />
+          </div>
+
           <SectionHeading
             align="split"
             eyebrow="Practice areas"

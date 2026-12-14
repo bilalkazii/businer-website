@@ -101,13 +101,8 @@ export function SiteFooter() {
             <h2 className="eyebrow-plain">Offices</h2>
             <ul className="mt-4 flex flex-col gap-4">
               {offices.map((office) => (
-                <li key={office.city} className="flex flex-col gap-1">
-                  <span className="flex items-baseline gap-2 text-sm font-medium text-navy">
-                    {office.city}
-                    <span className="text-[0.68rem] font-normal uppercase tracking-[0.12em] text-muted">
-                      {office.focus}
-                    </span>
-                  </span>
+                <li key={office.city} className="text-sm font-medium text-navy">
+                  {office.city}
                 </li>
               ))}
             </ul>

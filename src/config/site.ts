@@ -23,7 +23,6 @@ export const siteConfig = {
     value: rawPhone,
     configured: rawPhone.length > 0,
   } satisfies ContactChannel,
-  officesSummary: "Mumbai Â· New Delhi Â· Bengaluru",
 } as const;
 
 export const legalDisclaimer = {

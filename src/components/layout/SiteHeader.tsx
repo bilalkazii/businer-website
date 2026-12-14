@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
@@ -74,7 +74,7 @@ export function SiteHeader() {
       className={cn(
         "fixed inset-x-0 top-0 z-50 transition-[background-color,border-color,box-shadow] duration-500 ease-[cubic-bezier(0.16,1,0.3,1)]",
         scrolled || mobileOpen
-          ? "border-b border-line bg-paper/90 shadow-[0_1px_24px_-12px_rgba(10,27,46,0.25)] backdrop-blur-md"
+          ? "border-b border-line bg-paper shadow-[0_1px_24px_-12px_rgba(10,27,46,0.25)]"
           : "border-b border-transparent bg-transparent",
       )}
     >

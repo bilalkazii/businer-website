@@ -1,0 +1,170 @@
+{
+  "desktop": {
+    "home": {
+      "status": 200,
+      "overflow": 0,
+      "h1": true,
+      "images": 5,
+      "totalImages": 5,
+      "title": "Corporate Legal Consultants",
+      "violations": []
+    },
+    "about": {
+      "status": 200,
+      "overflow": 0,
+      "h1": true,
+      "images": 3,
+      "totalImages": 4,
+      "title": "About — Businer",
+      "violations": []
+    },
+    "approach": {
+      "status": 200,
+      "overflow": 0,
+      "h1": true,
+      "images": 2,
+      "totalImages": 2,
+      "title": "Our Approach — Businer",
+      "violations": []
+    },
+    "contact": {
+      "status": 200,
+      "overflow": 0,
+      "h1": true,
+      "images": 2,
+      "totalImages": 2,
+      "title": "Contact — Businer",
+      "violations": []
+    },
+    "ma": {
+      "status": 200,
+      "overflow": 0,
+      "h1": true,
+      "images": 3,
+      "totalImages": 3,
+      "title": "International M&A — Businer",
+      "violations": []
+    },
+    "retainers": {
+      "status": 200,
+      "overflow": 0,
+      "h1": true,
+      "images": 3,
+      "totalImages": 3,
+      "title": "Corporate Retainers — Businer",
+      "violations": []
+    },
+    "other": {
+      "status": 200,
+      "overflow": 0,
+      "h1": true,
+      "images": 3,
+      "totalImages": 3,
+      "title": "Other Corporate Services — Businer",
+      "violations": []
+    },
+    "consoleErrors": []
+  },
+  "mobile": {
+    "home": {
+      "status": 200,
+      "overflow": 0,
+      "h1": true,
+      "images": 4,
+      "totalImages": 5,
+      "title": "Corporate Legal Consultants",
+      "violations": []
+    },
+    "about": {
+      "status": 200,
+      "overflow": 0,
+      "h1": true,
+      "images": 3,
+      "totalImages": 4,
+      "title": "About — Businer",
+      "violations": []
+    },
+    "approach": {
+      "status": 200,
+      "overflow": 0,
+      "h1": true,
+      "images": 2,
+      "totalImages": 2,
+      "title": "Our Approach — Businer",
+      "violations": []
+    },
+    "contact": {
+      "status": 200,
+      "overflow": 0,
+      "h1": true,
+      "images": 2,
+      "totalImages": 2,
+      "title": "Contact — Businer",
+      "violations": []
+    },
+    "ma": {
+      "status": 200,
+      "overflow": 0,
+      "h1": true,
+      "images": 3,
+      "totalImages": 3,
+      "title": "International M&A — Businer",
+      "violations": []
+    },
+    "retainers": {
+      "status": 200,
+      "overflow": 0,
+      "h1": true,
+      "images": 3,
+      "totalImages": 3,
+      "title": "Corporate Retainers — Businer",
+      "violations": []
+    },
+    "other": {
+      "status": 200,
+      "overflow": 0,
+      "h1": true,
+      "images": 3,
+      "totalImages": 3,
+      "title": "Other Corporate Services — Businer",
+      "violations": []
+    },
+    "consoleErrors": []
+  },
+  "reduced": {
+    "h1": true,
+    "h1Opacity": "1",
+    "heroImg": {
+      "complete": true,
+      "nw": 1440
+    }
+  },
+  "nojs": {
+    "h1": 1,
+    "heroImg": 1,
+    "visibleText": "Skip to content\nServices\nApproach\nAbout\nContact\nRequest a Consultation\nCORPORATE LEGAL CONSULTANTS\nStrategic legal couns"
+  },
+  "perf": {
+    "desktop": {
+      "lcp": 188,
+      "cls": 0,
+      "jsBytes": 211811,
+      "cssBytes": 11054,
+      "imageBytes": 132753,
+      "imageRequests": [
+        "%2Fimages%2Fhero-architecture.jpg",
+        "%2Fimages%2Fhero-detail.jpg"
+      ]
+    },
+    "mobile": {
+      "lcp": 132,
+      "cls": 0,
+      "jsBytes": 206332,
+      "cssBytes": 11054,
+      "imageBytes": 21072,
+      "imageRequests": [
+        "%2Fimages%2Fhero-architecture.jpg"
+      ]
+    }
+  }
+}

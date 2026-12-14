@@ -1,4 +1,4 @@
-# Businer — Corporate Legal Consultants
+﻿# Businer — Corporate Legal Consultants
 
 Official website for **Businer**, a corporate legal consultancy advising businesses on
 international M&A, corporate retainers and cross-border corporate matters.
@@ -40,9 +40,11 @@ locally from `public/`.
 
 ## Website features
 
-- **Photographic architectural hero** with a layered foreground façade, responsive
+- **Photographic architectural hero** with a layered foreground façade, responsive
   legibility veil and scroll-linked GSAP parallax (media, foreground, copy and veil move
-  independently).
+  independently). One optimized photograph is used for the initial poster, loaded hero,
+  mobile, reduced-motion and no-JS states; the previous live Three.js hero and SVG
+  panels have been removed. Redesign evidence is in `docs/redesign/`.
 - **Scroll reveal system** (`Reveal` + IntersectionObserver controller) with multiple
   variants and a scroll-position safety scan so content is never left invisible.
 - **Service cards** with a pointer-driven perspective tilt (disabled for touch and
@@ -145,7 +147,9 @@ files are git-ignored.
 2. **Webhook/CRM** — used when `ENQUIRY_WEBHOOK_URL` is set.
 
 If neither is configured the API returns `503` with `code: "not_configured"`, and the UI
-shows an honest "not configured" notice. No false success is ever reported.
+shows a neutral "Online enquiries are temporarily unavailable" notice. The public
+direct-contact card is omitted until contact details are configured. No false success
+is ever reported.
 
 Response codes:
 
@@ -226,5 +230,8 @@ The Businer logo is included in `public/brand/` (`logo-original.png` is the supp
 master; `logo.png` is the same artwork with transparent margins trimmed) and is used in
 the header, footer, favicons and Open Graph image.
 
-Architectural photography is CC0-licensed; per-image credits are recorded in
-`src/content/architecture.ts`.
+Architectural photography is CC0-licensed. Per-image credits, source URLs and output
+sizes are recorded in `src/content/architecture.ts`, in the footer's "Photography
+credits" disclosure, and in `docs/redesign/README.md`. All images are self-hosted in
+`public/images/` and served through `next/image`; no external runtime image dependency
+is used.

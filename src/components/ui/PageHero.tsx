@@ -1,4 +1,4 @@
-import Image from "next/image";
+﻿import Image from "next/image";
 import type { ReactNode } from "react";
 import { Reveal } from "@/components/motion/Reveal";
 import type { ArchitectureImage } from "@/content/architecture";
@@ -64,6 +64,7 @@ export function PageHero({
                 src={photo.src}
                 alt={photo.alt}
                 fill
+                priority
                 placeholder="blur"
                 blurDataURL={photo.blurDataURL}
                 sizes="(min-width: 1024px) 42vw, 100vw"

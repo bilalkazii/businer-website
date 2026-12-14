@@ -81,14 +81,11 @@ export default function ContactPage() {
                       <p className="text-[0.95rem] font-medium text-navy">
                         {office.city}
                       </p>
-                      <p className="mt-0.5 text-[0.75rem] text-muted">
-                        {office.focus}
-                      </p>
                     </li>
                   ))}
                 </ul>
                 <p className="mt-5 border-t border-line pt-4 text-[0.7rem] leading-relaxed text-muted">
-                  Address details are available on request.
+                  Address details available on request.
                 </p>
               </div>
 
